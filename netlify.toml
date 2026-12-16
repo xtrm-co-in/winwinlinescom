@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/api/*"
+  to = "https://container-inventory-web-48705880498.asia-east1.run.app/api/:splat"
+  status = 200
+  force = true
