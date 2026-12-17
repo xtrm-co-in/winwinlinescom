@@ -1,8 +1,3 @@
-[build]
-  command = "npm run build"
-  publish = "dist"
-  functions = "netlify/functions"
-
 [[redirects]]
   from = "/api/v1/tracking/containers/*"
   to = "/.netlify/functions/track/:splat"
