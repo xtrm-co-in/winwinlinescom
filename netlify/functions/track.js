@@ -7,7 +7,7 @@ exports.handler = async function(event) {
       method: "GET",
       headers: {
         Accept: "application/json",
-        Authorization: "Bearer qz1ENKqKfnXh-9DdzUh-3d5SUbOgi-7pv0JjlgEoSY8",
+        // Authorization: "Bearer qz1ENKqKfnXh-9DdzUh-3d5SUbOgi-7pv0JjlgEoSY8",
         "x-api-key": "qz1ENKqKfnXh-9DdzUh-3d5SUbOgi-7pv0JjlgEoSY8",
       },
     });
